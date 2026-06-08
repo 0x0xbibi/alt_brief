@@ -1,0 +1,6 @@
+notion-client
+ddgs
+trafilatura
+python-dotenv
+requests
+deep-translator
